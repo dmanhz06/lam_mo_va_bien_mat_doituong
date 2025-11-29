@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>opacity-display-visibility</title>
+</head>
+<body>
+
+    <h1>opacity-display-visibility</h1>
+
+        <input type="checkbox" id="cb-display">
+        Ẩn bằng display:none
+    <br>
+
+        <input type="checkbox" id="cb-visibility">
+        Ẩn bằng visibility:hidden
+    <br>
+
+        <input type="checkbox" id="cb-opacity">
+        Làm mờ (opacity) trong 1.5s rồi biến mất
+    <br><br>
+
+    <img src="./img/meo.png" id="logo" alt="ảnh logo">
+
+    
+    <p>chữ sau ảnh kiểm tra xem có bị mất khoảng trống hay ko</p>
+    <h3>Kết luận:</h3>
+    <p>ẩn bằng display:none => mất luôn đối tượng mất luôn khoảng trống</p>
+    <p>ẩn bằng visibility:hidden => mất đối tượng giữ nguyên khoảng trống</p>
+    <p>ẩn bằng opacity => đối tượng chỉ làm mờ cho không thấy, vẫn còn tồn tại , vẫn chọn được</p>
+</body>
+</html>

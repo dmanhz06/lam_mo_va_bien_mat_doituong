@@ -1,0 +1,32 @@
+/* Ảnh mặc định */
+#logo {
+    width: 200px;
+    transition: 1.5s; /* dùng cho checkbox 3 */
+}
+
+/* --- Checkbox 1: display:none --- */
+#cb-display:checked ~ #logo {
+    display: none;
+}
+
+/* --- Checkbox 2: visibility:hidden --- */
+#cb-visibility:checked ~ #logo {
+    visibility: hidden;
+}
+
+/* --- Checkbox 3: opacity 0 + biến mất --- */
+#cb-opacity:checked ~ #logo {
+    opacity: 0;
+    visibility: hidden; /* để không click vào được khi đã mờ */
+}
+h1{
+    text-align: center;
+    color:rgb(8, 0, 255)
+}
+h3{
+    color: red;
+}
+p{
+    font-size: 20px;
+    color: green;
+}
